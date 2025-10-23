@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Mail, Phone, MapPin } from "lucide-react";
-import FooterLayout from "./FooterLayout";
 import FooterSitemap from "./FooterSitemap";
 import SocialIcons from "./SocialIcons";
 import FooterCopyright from "./FooterCopyright";
